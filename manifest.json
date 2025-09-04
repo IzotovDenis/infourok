@@ -1,0 +1,24 @@
+{
+"name": "Infourok OK Logger",
+"version": "1.0.0",
+"manifest_version": 3,
+"description": "Пишет \"ОК\" в консоль на страницах сайта infourok.ru.",
+"content_scripts": [
+{
+"matches": [
+"https://infourok.ru/*",
+"http://infourok.ru/*"
+],
+"js": ["content.js"],
+"run_at": "document_start"
+}
+],
+"action": {
+"default_popup": "popup.html",
+"default_title": "Infourok OK Extension"
+},
+"permissions": [
+"activeTab",
+"tabs"
+]
+}
